@@ -1,0 +1,38 @@
+# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Pp]ackages/
+/[Pp]rojectSettings/UserSettings/
+/[Pp]rojectSettings/ProjectVersion.txt
+/[Aa]ssembly-[Cc]Sharp.csproj
+/[Aa]ssembly-[Cc]Sharp-Editor.csproj
+/[Aa]ssembly-[Cc]Sharp-firstpass.csproj
+/[Aa]ssembly-[Cc]Sharp-firstpass-Editor.csproj
+# Visual Studio / Rider files
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+# OS generated files
+.DS_Store
+.localized
+Thumbs.db
+# Mac
+.fseventd
+.Spotlight-V100
+.Trashes
+# Windows
+desktop.ini
